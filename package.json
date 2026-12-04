@@ -1,6 +1,6 @@
 {
   "name": "com.fms.toolkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Toolkit Extended",
   "description": "Author: Jorge Nauel Gerones.\nThis plugin is a base of utilities for games created with the Unity graphics engine.",
   "unity": "2023.1",
@@ -21,5 +21,15 @@
     "name": "Fractured Mesh Studios",
     "url": "https://www.unity3d.com",
     "email": "gerones.jorge@gmail.com"
+  },
+  "dependencies": {
+    "com.fms.core": "0.5.0",
+    "com.fms.data": "1.0.96",
+    "com.fms.logger": "0.0.2",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0"
   }
 }

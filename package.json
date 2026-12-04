@@ -1,6 +1,6 @@
 {
   "name": "com.fms.toolkit",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "Toolkit Extended",
   "description": "Author: Jorge Nauel Gerones.\nThis plugin is a base of utilities for games created with the Unity graphics engine.",
   "unity": "2023.1",

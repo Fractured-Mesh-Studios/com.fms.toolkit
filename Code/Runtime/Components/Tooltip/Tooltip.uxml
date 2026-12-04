@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Code/Components/Tooltip/Tooltip.uss?fileID=7433441132597879392&amp;guid=47f20ee483ac15342940ddaa16dd90c6&amp;type=3#Tooltip"/>
+    <ui:VisualElement name="Tooltip" picking-mode="Ignore" class="tooltip-root tooltip-root--visible">
+        <ui:Label text="Default Tooltip Text" class="tooltip-text"/>
+        <ui:VisualElement class="tooltip-arrow"/>
+    </ui:VisualElement>
+</ui:UXML>

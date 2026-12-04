@@ -1,0 +1,102 @@
+.modern-toggle-rect {
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+}
+
+.modern-toggle-rect .unity-toggle__label {
+    flex-grow: 1;
+    color: var(--color-text-main);
+    font-size: 16px;
+    flex-shrink: 0;
+    -unity-text-align: middle-left;
+    -unity-font-style: normal;
+    padding-left: 5px;
+    padding-right: 5px;
+    border-left-width: 2px;
+    border-left-color: var(--color-accent);
+}
+
+.modern-toggle-rect .unity-toggle__input {
+    flex-grow: 1;
+    max-width: 62px;
+    height: auto;
+    background-color: var(--border-strong);
+    border-radius: 15px;
+    position: relative;
+    border-width: 0;
+    transition-property: background-color, ignored;
+    transition-duration: 0.3s, 0s;
+    min-width: 62px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-left-color: var(--color-bg-base);
+    border-right-color: var(--color-bg-base);
+    border-top-color: var(--color-bg-base);
+    border-bottom-color: var(--color-bg-base);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    flex-shrink: 1;
+    flex-direction: column;
+    min-height: 32px;
+    max-height: 32px;
+    opacity: 1;
+}
+
+.modern-toggle-rect .unity-toggle__checkmark {
+    background-image: none;
+    background-color: var(--color-text-main);
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    transition-property: left, background-color;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-out-sine;
+    border-top-left-radius: 0%;
+    border-top-right-radius: 0%;
+    border-bottom-right-radius: 0%;
+    border-bottom-left-radius: 0%;
+    -unity-background-scale-mode: stretch-to-fill;
+    background-position-x: center;
+    background-position-y: center;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--color-text-dark);
+    border-left-color: var(--color-text-dark);
+    border-right-color: var(--color-text-dark);
+    border-bottom-color: var(--color-text-dark);
+}
+
+.modern-toggle-rect:checked .unity-toggle__input {
+}
+
+.modern-toggle-rect:checked .unity-toggle__checkmark {
+    left: 34px;
+    background-color: var(--color-accent);
+}
+
+.modern-toggle-rect:hover .unity-toggle__input {
+    border-left-color: var(--color-accent-hover);
+    border-right-color: var(--color-accent-hover);
+    border-top-color: var(--color-accent-hover);
+    border-bottom-color: var(--color-accent-hover);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    transition-duration: 0.25s;
+    transition-property: border-color;
+}

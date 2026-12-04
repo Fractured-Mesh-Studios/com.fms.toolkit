@@ -1,0 +1,82 @@
+/* PopupStyles.uss */
+
+.popup-root {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+    /* Usamos opacidad para el fade */
+    opacity: 1;
+    /* Unity usa esta propiedad para habilitar/deshabilitar interacci�n */
+    display: flex;
+    /* Sintaxis de transici�n correcta para Unity */
+    transition-property: opacity;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-out-cubic;
+}
+
+/* Clase para ocultar: el display:none lo aplica PopupService al terminar la animacion */
+.popup-root.hidden {
+    opacity: 0;
+}
+
+.popup-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.popup-container {
+    background-color: var(--color-bg-main);
+    border-width: 1px;
+    border-color: var(--border-subtle);
+    padding: 40px;
+    width: 550px;
+    align-items: center;
+    border-right-width: 4px;
+    border-right-color: var(--color-accent);
+    /* En Unity, las transformaciones se manejan mejor as� para animar scale */
+    scale: 1 1;
+    transition-property: scale;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-out-back;
+}
+
+/* Efecto de escala cuando est� oculto */
+.popup-root.hidden .popup-container {
+    scale: 0.8 0.8;
+}
+
+.popup-title {
+    color: var(--color-accent);
+    font-size: 28px;
+    -unity-font-style: bold;
+    margin-bottom: 10px;
+    /* Unity no soporta letter-spacing en USS, se quita para evitar error */
+}
+
+.popup-divider {
+    height: 2px;
+    width: 60px;
+    background-color: var(--color-accent);
+    margin-bottom: 25px;
+}
+
+.popup-message {
+    color: var(--color-text-main);
+    font-size: 16px;
+    -unity-text-align: middle-center;
+    margin-bottom: 35px;
+    white-space: normal; /* Permite que el texto salte de l�nea */
+}
+
+.popup-actions {
+    flex-direction: row;
+    justify-content: center;
+}

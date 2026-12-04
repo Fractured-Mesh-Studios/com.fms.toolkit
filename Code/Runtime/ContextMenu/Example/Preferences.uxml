@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <UI.ContextMenu.ContextMenuTarget filter="RightMouse" style="width: auto; height: auto; background-color: rgb(51, 51, 51); border-left-color: rgb(31, 214, 135); border-right-color: rgb(31, 214, 135); border-top-color: rgb(31, 214, 135); border-bottom-color: rgb(31, 214, 135); border-top-width: 2px; border-right-width: 2px; border-bottom-width: 2px; border-left-width: 2px; min-width: 16px; min-height: 16px; max-width: 64px; max-height: 64px; aspect-ratio: 1;">
+        <ui:Label text="[-]" style="flex-grow: 1; -unity-text-align: middle-center; font-size: 20px; color: rgb(255, 255, 255); padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0;"/>
+    </UI.ContextMenu.ContextMenuTarget>
+</ui:UXML>

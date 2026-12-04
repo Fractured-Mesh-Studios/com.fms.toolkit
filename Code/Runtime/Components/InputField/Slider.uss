@@ -1,0 +1,101 @@
+.unity-slider {
+    margin-bottom: 8px;
+    padding: 4px 0;
+}
+
+.unity-slider .unity-label {
+    color: var(--color-text-main);
+    font-size: 14px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    min-width: 120px;
+}
+
+.unity-slider #unity-tracker {
+    background-color: var(--color-bg-panel);
+    border-color: var(--border-subtle);
+    border-width: 1px;
+    border-radius: 10px;
+    height: 6px;
+    margin-top: -3px;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+
+.unity-slider #unity-dragger {
+    background-color: var(--color-text-main);
+    border-color: var(--color-accent);
+    border-width: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    top: 50%;
+    margin-top: -9px;
+    transition-property: scale, background-color, box-shadow;
+    transition-duration: 0.2s;
+}
+
+.unity-slider #unity-dragger:hover {
+    scale: 1.2;
+    background-color: var(--color-accent);
+    box-shadow: 0 0 10px var(--unity-selection-color);
+}
+
+.unity-slider #unity-drag-container {
+}
+
+.unity-slider:active #unity-dragger {
+    scale: 1.1;
+    border-color: var(--color-text-main);
+}
+
+/* El Scroller de un ScrollView contiene un Slider interno: se anulan los estilos anteriores para que no lo deformen */
+.unity-scroller .unity-slider {
+    margin-bottom: 0;
+    padding: 0;
+}
+
+.unity-scroller .unity-slider #unity-tracker {
+    background-color: var(--color-bg-main);
+    border-color: var(--color-accent);
+    border-width: 1px;
+    border-radius: 0;
+    margin-top: 0;
+}
+
+.unity-scroller--vertical .unity-slider #unity-tracker {
+    top: 0;
+    bottom: 0;
+    height: auto;
+}
+
+.unity-scroller--horizontal .unity-slider #unity-tracker {
+    top: 0;
+    height: 100%;
+}
+
+.unity-scroller .unity-slider #unity-dragger,
+.unity-scroller .unity-slider #unity-dragger:hover,
+.unity-scroller .unity-slider:active #unity-dragger {
+    background-color: var(--color-accent-hover);
+    border-color: var(--color-accent);
+    border-width: 1px;
+    border-radius: 0;
+    top: 0;
+    margin-top: 0;
+    scale: 1;
+    box-shadow: none;
+    transition-duration: 0s;
+}
+
+.unity-scroller--vertical .unity-slider #unity-dragger {
+    left: 0;
+    margin-left: 0;
+    width: 100%;
+}
+
+.unity-scroller--horizontal .unity-slider #unity-dragger {
+    height: 100%;
+}

@@ -1,0 +1,16 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Mirror/Examples/Steam/UI/Popup/Popup.uss?fileID=7433441132597879392&amp;guid=9bc891f34b024a24e876ba67911c28ff&amp;type=3#Popup" />
+    <Style src="project://database/Assets/Mirror/Examples/Steam/UI/Base/Base.uss?fileID=7433441132597879392&amp;guid=35e4a8c183d2369428f9e7564f082501&amp;type=3#Base" />
+    <ui:VisualElement name="PopupRoot" class="popup-root hidden">
+        <ui:VisualElement class="popup-backdrop" />
+        <ui:VisualElement name="PopupContainer" class="popup-container">
+            <ui:Label text="CONFIRMATION" name="PopupTitle" class="popup-title" />
+            <ui:VisualElement class="popup-divider" />
+            <ui:Label text="Are you sure you want to exit the game? All unsaved progress will be lost." name="PopupMessage" class="popup-message" />
+            <ui:VisualElement class="popup-actions">
+                <ui:Button text="CANCEL" name="CancelButton" class="btn-flat btn-outline" />
+                <ui:Button text="CONFIRM" name="ConfirmButton" class="btn-flat btn-accent" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

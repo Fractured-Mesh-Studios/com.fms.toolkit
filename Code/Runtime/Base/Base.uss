@@ -1,0 +1,93 @@
+.btn-flat {
+    height: 40px;
+    padding: 0 20px;
+    background-color: rgb(35, 35, 35);
+    color: var(--color-text-main);
+    border-width: 0;
+    margin-right: 10px;
+}
+
+.btn-accent {
+    background-color: var(--color-accent);
+    color: var(--color-text-dark);
+}
+
+.btn-accent:hover {
+    background-color: var(--color-accent-hover);
+}
+
+.btn-outline {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 1px;
+    border-color: var(--border-strong);
+}
+
+.btn-text {
+    -unity-text-align: middle-center;
+}
+
+.btn-flat:hover {
+    background-color: rgb(37, 37, 37);
+}
+
+.input-flat {
+    flex-grow: 1;
+    color: var(--color-text-main);
+}
+
+.input-flat TextInput {
+    border-top-color: var(--color-accent);
+    border-right-color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+    border-left-color: var(--color-accent);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    background-color: var(--color-bg-header);
+    color: var(--color-text-main);
+}
+
+.enum-flat {
+    flex-grow: 1;
+    color: var(--color-text-main);
+}
+
+.enum-flat .unity-enum-field__arrow {
+    -unity-background-image-tint-color: var(--color-accent);
+}
+
+.enum-flat .unity-enum-field__input {
+    border-left-color: var(--color-accent);
+    border-right-color: var(--color-accent);
+    border-top-color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+    background-color: var(--color-bg-header);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+}
+
+.integer-flat {
+    flex-grow: 1;
+    color: var(--color-text-main);
+}
+
+.integer-flat .unity-integer-field__input {
+    flex-grow: 1;
+    color: rgb(255, 255, 255);
+    border-left-color: var(--color-accent);
+    border-right-color: var(--color-accent);
+    border-top-color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    background-color: var(--color-bg-header);
+}

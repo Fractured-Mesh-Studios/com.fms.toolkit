@@ -1,0 +1,30 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Steam/UI/Components/Spinner/Spinner.uss?fileID=7433441132597879392&amp;guid=1cafe25870875014a968080dc1357abf&amp;type=3#Spinner"/>
+    <ui:VisualElement name="Background" class="background"/>
+    <ui:VisualElement name="Spinner" class="root">
+        <ui:VisualElement name="Line" class="length">
+            <ui:VisualElement class="segment">
+                <ui:VisualElement class="dot"/>
+                <ui:VisualElement class="dot"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Line" class="length" style="position: absolute; rotate: 90deg;">
+            <ui:VisualElement class="segment">
+                <ui:VisualElement class="dot"/>
+                <ui:VisualElement class="dot"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Line" class="length" style="position: absolute; rotate: 45deg;">
+            <ui:VisualElement class="segment">
+                <ui:VisualElement class="dot"/>
+                <ui:VisualElement class="dot"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Line" class="length" style="position: absolute; rotate: -45deg;">
+            <ui:VisualElement class="segment">
+                <ui:VisualElement class="dot"/>
+                <ui:VisualElement class="dot"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

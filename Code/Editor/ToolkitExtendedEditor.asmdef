@@ -1,0 +1,16 @@
+{
+    "name": "ToolkitExtendedEditor",
+    "rootNamespace": "UI",
+    "references": [
+        "GUID:9d48991af73763748805dfd7d04b31aa"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

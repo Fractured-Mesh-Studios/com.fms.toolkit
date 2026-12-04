@@ -1,0 +1,72 @@
+.unity-base-field.modern-dropdown {
+    margin-bottom: 2px;
+    padding: 4px 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    margin-top: 2px;
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.modern-dropdown .unity-label {
+    color: var(--color-text-main);
+    font-size: 14px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    min-width: 120px;
+}
+
+.modern-dropdown .unity-base-field__input {
+    background-color: var(--color-bg-panel);
+    border-width: 1px;
+    border-color: var(--border-subtle);
+    border-radius: 0;
+    padding: 6px 12px;
+    flex-direction: row;
+    align-items: center;
+    transition-property: border-color, background-color;
+    transition-duration: 0.2s;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+}
+
+.modern-dropdown:hover .unity-base-field__input {
+    border-color: var(--color-accent-hover);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.modern-dropdown .unity-base-popup-field__arrow {
+    -unity-background-image-tint-color: var(--color-accent);
+    width: 12px;
+    height: 12px;
+    transition-property: rotate;
+    transition-duration: 0.3s;
+}
+
+.modern-dropdown .unity-enum-field__arrow {
+    -unity-background-image-tint-color: var(--color-accent);
+    width: 12px;
+    height: 12px;
+    transition-property: rotate;
+    transition-duration: 0.3s;
+}
+
+.modern-dropdown .unity-enum-field__text {
+    color: var(--color-text-main);
+}
+
+.modern-dropdown:focus .unity-base-popup-field__arrow {
+    rotate: 180deg;
+}
+
+.modern-dropdown .unity-base-popup-field__input {
+    color: var(--color-text-main);
+}

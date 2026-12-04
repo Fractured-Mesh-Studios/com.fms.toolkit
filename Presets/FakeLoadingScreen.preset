@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!181963792 &2655988077585873504
+Preset:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FakeLoadingScreen
+  m_TargetType:
+    m_NativeTypeID: 114
+    m_ManagedTypePPtr: {fileID: 11500000, guid: 9a327c77f4af5f548b819c2dd18815a6, type: 3}
+    m_ManagedTypeFallback: 
+  m_Properties:
+  - target: {fileID: 0}
+    propertyPath: m_Enabled
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_EditorHideFlags
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_EditorClassIdentifier
+    value: Assembly-CSharp::FakeLoadingScreen
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.size
+    value: 7
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[0].title
+    value: Core
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[0].message
+    value: INITIALIZING CORE SYSTEMS...
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[0].duration
+    value: 0.3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[1].title
+    value: Steam
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[1].message
+    value: CONNECTING TO STEAMWORKS...
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[1].duration
+    value: 0.2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[2].title
+    value: SteamUser
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[2].message
+    value: FETCHING USER PROFILE...
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[2].duration
+    value: 0.1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[3].title
+    value: Shaders
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[3].message
+    value: LOADING SHADERS...
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[3].duration
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[4].title
+    value: Database
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[4].message
+    value: SYNCING DATABASE...
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[4].duration
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[5].title
+    value: Cache
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[5].message
+    value: CLEANING CACHE...
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[5].duration
+    value: 0.25
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[6].title
+    value: Lobby
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[6].message
+    value: PREPARING LOBBY INTERFACE...
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: messages.Array.data[6].duration
+    value: 0.45
+    objectReference: {fileID: 0}
+  m_ExcludedProperties: []
+  m_CoupledType:
+    m_NativeTypeID: 0
+    m_ManagedTypePPtr: {fileID: 0}
+    m_ManagedTypeFallback: 
+  m_CoupledProperties: []

@@ -1,0 +1,60 @@
+.background {
+    flex-grow: 1;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    bottom: 0%;
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+.dot {
+    flex-grow: 0;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-left-color: var(--color-accent);
+    border-right-color: var(--color-accent);
+    border-top-color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+    height: 10px;
+    background-color: var(--color-accent-hover);
+    border-top-left-radius: 1.5px;
+    border-top-right-radius: 1.5px;
+    border-bottom-right-radius: 1.5px;
+    border-bottom-left-radius: 1.5px;
+}
+
+.segment {
+    flex-grow: 1;
+    min-width: 3px;
+    justify-content: space-between;
+    align-items: stretch;
+    align-self: center;
+    align-content: center;
+}
+
+.length {
+    flex-grow: 0;
+    height: 12%;
+}
+
+.root {
+    flex-grow: 1;
+    align-items: stretch;
+    justify-content: space-around;
+    align-self: center;
+    align-content: auto;
+}
+
+.spinner-container {
+    opacity: 0; /* Hidden by default */
+    transition-property: opacity;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+}
+
+.spinner-container--visible {
+    opacity: 1;
+}

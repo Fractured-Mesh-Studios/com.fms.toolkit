@@ -1,0 +1,45 @@
+.modal-anim 
+{
+    /* Estado visible por defecto */
+    opacity: 1;
+    scale: 1 1;
+    
+    /* Definimos qué propiedades se animan */
+    transition-property: opacity, scale;
+    transition-duration: 0.3s;
+    /* "ease-out-back" le da un pequeño rebote muy sutil al final */
+    transition-timing-function: ease-out-back;
+}
+
+.modal-window.modal-anim 
+{
+    /* Usamos tus variables para que el borde brille al aparecer */
+    border-color: var(--border-subtle);
+    transition-property: opacity, scale, border-color; /* Añadimos border-color a la transición */
+}
+
+.modal-anim--hidden 
+{
+    opacity: 0;
+    /* Empieza un poco más pequeño (0.9) para dar sensación de profundidad */
+    scale: 0.9 0.9;
+    
+    /* Al ocultar, usamos 'ease-in' para que sea más rápido al salir */
+    transition-timing-function: ease-in;
+    transition-duration: 0.2s;
+
+    border-color: rgba(0, 0, 0, 0);
+    opacity: 0;
+}
+
+.backdrop-fade 
+{
+    background-color: rgba(0, 0, 0, 0.8);
+    transition-property: background-color;
+    transition-duration: 0.4s;
+}
+
+.backdrop-fade--hidden 
+{
+    background-color: rgba(0, 0, 0, 0);
+}

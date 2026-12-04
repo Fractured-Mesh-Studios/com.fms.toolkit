@@ -1,0 +1,59 @@
+.unity-progress-bar {
+    margin-bottom: 0;
+    background-color: transparent;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.unity-progress-bar .unity-label {
+    color: var(--color-text-main);
+    font-size: 12px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.unity-progress-bar__background {
+    background-color: var(--color-bg-panel);
+    border-color: var(--border-subtle);
+    border-width: 1px;
+    border-radius: 15px;
+    height: 18px;
+    overflow: hidden;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+}
+
+.unity-progress-bar__progress {
+    border-radius: 12px;
+    margin: 1px;
+    transition-property: width;
+    transition-duration: 0.3s;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 2px;
+    background-color: var(--color-accent);
+}
+
+.unity-progress-bar__title-container {
+    justify-content: center;
+}
+
+.unity-progress-bar__title {
+    color: var(--color-text-main);
+    -unity-font-style: bold;
+    font-size: 10px;
+    text-shadow: 1px 1px 2px var(--color-bg-main);
+}

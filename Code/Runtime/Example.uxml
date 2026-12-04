@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Code/Components/Scroll/Scroll.uss?fileID=7433441132597879392&amp;guid=a6dff7c01fe3e4e48b2ffdcf60874114&amp;type=3#Scroll"/>
+    <ui:Scroller high-value="100" direction="Horizontal" value="42" style="flex-grow: 1;"/>
+</ui:UXML>

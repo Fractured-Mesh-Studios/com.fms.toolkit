@@ -1,0 +1,52 @@
+/* Contenedor que sostendrá todas las notificaciones (ponelo en tu UI principal) */
+.notification-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 300px;
+    align-items: flex-end;
+}
+
+.notification-item {
+    flex-direction: row;
+    background-color: var(--color-bg-main);
+    border-width: 1px;
+    border-color: var(--border-subtle);
+    margin-bottom: 10px;
+    width: 280px;
+    /* Animaciones */
+    translate: 0 0;
+    opacity: 1;
+    transition-property: translate, opacity;
+    transition-duration: 0.4s;
+    transition-timing-function: ease-out-back;
+}
+
+/* Estado cuando la notificación está "fuera" o desapareciendo */
+.item-hidden {
+    translate: 350px 0;
+    opacity: 0;
+}
+
+.notification-accent-bar {
+    width: 4px;
+    background-color: var(--color-accent);
+}
+
+.notification-content {
+    padding: 12px 15px;
+    flex-grow: 1;
+}
+
+.notification-title {
+    color: var(--color-accent);
+    font-size: 11px;
+    -unity-font-style: bold;
+    margin-bottom: 2px;
+}
+
+.notification-message {
+    color: var(--color-text-main);
+    font-size: 13px;
+    white-space: normal;
+}

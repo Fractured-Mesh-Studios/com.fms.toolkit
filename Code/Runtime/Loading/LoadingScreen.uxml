@@ -1,0 +1,24 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Steam/UI/Loading/LoadingScreen.uss?fileID=7433441132597879392&amp;guid=6a834318499339440b1f3eec0ce9309b&amp;type=3#LoadingScreen"/>
+    <ui:VisualElement picking-mode="Ignore" name="Background" class="background"/>
+    <ui:VisualElement name="LoadingRoot" class="loading-root">
+        <ui:VisualElement class="loading-header">
+            <ui:Label text="SYSTEM INITIALIZATION" class="loading-title"/>
+            <ui:VisualElement class="loading-header-line"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="loading-progress-area">
+            <ui:Label text="LOADING SCENE..." name="LoadingStatusText" class="status-text"/>
+            <ui:VisualElement class="progress-bar-container">
+                <ui:VisualElement name="ProgressBarFill" class="progress-bar-fill"/>
+                <ui:VisualElement class="progress-bar-overlay"/>
+            </ui:VisualElement>
+            <ui:Label text="0%" name="LoadingPercentage" class="percentage-text"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="loading-footer">
+            <ui:Label text="[PRESS ANY KEY TO CONTINUE]" name="ContinueText" class="continue-text hidden"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement picking-mode="Ignore" name="Content" style="flex-grow: 1; position: absolute; top: 0; right: 0; bottom: 0; left: 0; align-items: flex-end; justify-content: flex-end; align-self: auto; align-content: auto;">
+        <ui:Image source="project://database/Assets/Steam/UI/Loading/Texture/LoadingObjectRT.renderTexture?fileID=8400000&amp;guid=2deb23dd7df0b4546a1dbdf7ffde59df&amp;type=2#LoadingObjectRT" enabled="true" name="Viewport" style="flex-grow: 0;"/>
+    </ui:VisualElement>
+</ui:UXML>

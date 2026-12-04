@@ -1,0 +1,69 @@
+.tooltip-root {
+    position: absolute;
+    padding: 8px 12px;
+    background-color: var(--color-bg-main);
+    border-width: 1px;
+    border-color: var(--color-accent);
+    border-radius: 2px;
+    opacity: 0;
+    scale: 0.8 0.8;
+    transition-property: opacity, scale;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-out-back;
+    picking-mode: Ignore;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-color: var(--color-accent);
+    border-right-color: var(--color-accent);
+    border-bottom-color: var(--color-accent);
+    border-left-color: var(--color-accent);
+    transform-origin: bottom;
+    max-width: 350px;
+}
+
+.tooltip-root--visible {
+    opacity: 1;
+    scale: 1 1;
+}
+
+.tooltip-text {
+    color: var(--color-text-main);
+    font-size: 16px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    padding-top: 4px;
+    padding-right: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    text-overflow: clip;
+    white-space: normal;
+}
+
+.tooltip-arrow {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: var(--color-bg-main);
+    border-left-width: 1px;
+    border-bottom-width: 1px;
+    border-color: var(--color-accent);
+    rotate: -45deg;
+    bottom: -5px;
+    align-self: center;
+    border-left-color: var(--color-accent);
+    border-right-color: var(--color-bg-main);
+    border-top-color: var(--color-bg-main);
+    border-bottom-color: var(--color-accent);
+    border-right-width: 1px;
+    border-top-width: 1px;
+}

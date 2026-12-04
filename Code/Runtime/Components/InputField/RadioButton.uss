@@ -1,0 +1,46 @@
+.unity-radio-button__checkmark-background {
+    background-color: var(--color-bg-panel);
+    border-color: var(--border-subtle);
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+}
+
+.unity-radio-button__checkmark {
+    background-color: var(--color-accent);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    opacity: 0;
+    scale: 0.5;
+    transition-property: opacity, scale;
+    transition-duration: 0.2s;
+}
+
+.unity-radio-button__input:checked .unity-radio-button__checkmark {
+    opacity: 1;
+    scale: 1;
+}
+
+.unity-radio-button__input:checked .unity-radio-button__checkmark-background {
+    border-color: var(--color-accent);
+}
+
+.unity-radio-button__label {
+    margin-left: 2px;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    color: var(--color-text-main);
+    -unity-text-align: middle-left;
+}
